@@ -1,5 +1,5 @@
-# APP00
-APP00 is the first attempt to create an EPM Solution in Google Workspace
+# EPM12
+APP00 is the first attempt to connect EPM00 Solution in Google Workspace
 
 1st ideas:
 - use GSheet as a Database but keeping in mind other Database are possible. Clients should be able to choose
